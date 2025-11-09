@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First Mid-Term Exam Marks</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        .container {
+            width: 400px;
+            margin: 0 auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input[type="number"] {
+            width: calc(100% - 22px); /* Adjust for padding and border */
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        input[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        input[type="submit"]:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>First Mid-Term Exam Marks Entry</h2>
+        <form action="#" method="post"> <!-- The 'action' attribute should point to your server-side script for saving data -->
+            <label for="tamil">Tamil:</label>
+            <input type="number" id="tamil" name="tamil_marks" min="0" max="100" required>
+
+            <label for="english">English:</label>
+            <input type="number" id="english" name="english_marks" min="0" max="100" required>
+
+            <label for="maths">Maths:</label>
+            <input type="number" id="maths" name="maths_marks" min="0" max="100" required>
+
+            <label for="physics">Physics:</label>
+            <input type="number" id="physics" name="physics_marks" min="0" max="100" required>
+
+            <label for="chemistry">Chemistry:</label>
+            <input type="number" id="chemistry" name="chemistry_marks" min="0" max="100" required>
+
+            <label for="computer">Computer:</label>
+            <input type="number" id="computer" name="computer_marks" min="0" max="100" required>
+
+            <input type="submit" value="Save Marks">
+        </form>
+    </div>
+</body>
+</html>
